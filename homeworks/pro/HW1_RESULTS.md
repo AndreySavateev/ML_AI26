@@ -42,4 +42,4 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-[Код приложения](app.py) · [Подготовка признаков](inference.py)
+[Код приложения и подготовка признаков](app.py)
